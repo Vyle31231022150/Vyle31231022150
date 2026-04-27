@@ -1,7 +1,7 @@
 <h1 align="center"> LE THANH VY🌷</h1>
 
 <p align="center">
-Business Information Systems | Management Information System | Aspiring Business Analyst
+Management Information System | Business Information Systems | Aspiring Business Analyst
 </p>
 
 ---
