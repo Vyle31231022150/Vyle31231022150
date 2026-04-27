@@ -1,16 +1,14 @@
-## Hi there 👋
+<h1 align="center"> LE THANH VY🌷</h1>
 
-<!--
-**Vyle31231022150/Vyle31231022150** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+Business Information Systems | Management Information System | Aspiring Business Analyst
+</p>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 👩‍💻 About me
+Final-year MIS student at UEH with a strong focus on Business Analysis and system thinking.  
+Experienced in requirements elicitation, stakeholder analysis, and translating business needs into structured requirements (URD, SRS).  
+Skilled in business process modeling (UML), use case development, and supporting system design.  
+Familiar with data analysis using SQL, contributing to data-driven decision making and business insights.  
+Adaptable in cross-functional collaboration and stakeholder communication.
